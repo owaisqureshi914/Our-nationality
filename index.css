@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+body{
+    background-color: green;
+}
+.nav >a{
+    margin-left: 50px;
+   font-size: 30px;
+}
+.nav>a:hover{
+    color: black;
+}
+.nav1{
+    text-decoration: none;
+    color: white;
+}
+.nav1:hover{
+    color: black;
+    border-bottom: 4px solid black;
+    transition: 3ms ease-in;
+}

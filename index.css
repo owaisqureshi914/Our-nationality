@@ -7,12 +7,12 @@
 body{
     background-color: green;
 }
-.nav >a{
+.menu >a{
     margin-left: 50px;
    font-size: 30px;
 }
-.nav>a:hover{
-    color: black;
+.menu >a:hover{
+    color: green;
 }
 .nav1{
     text-decoration: none;
@@ -22,4 +22,7 @@ body{
     color: black;
     border-bottom: 4px solid black;
     transition: 3ms ease-in;
+}
+.mt{
+    margin-top: 15%;
 }
